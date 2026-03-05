@@ -4,8 +4,9 @@ const { ipcRenderer } = require('electron');
 
 let afterImageData = ''; // 用于存储转换后的base64图像数据
 let uploadedFileName = ''; // 全局变量，存储文件名
-const comfyUIBaseUrl = 'http://127.0.0.1:8188'; // ComfyUI 上传接口
+// const comfyUIBaseUrl = 'http://127.0.0.1:8188'; // ComfyUI 上传接口
 const comfyUIWebSocketUrl = 'ws://127.0.0.1:8188/ws?client_id=test003';
+const comfyUIBaseUrl = ' https://nonimmune-shona-precisely.ngrok-free.dev '; 
 
 // 新增：建筑类型预设参数（覆盖api.json的关键参数）
 const buildingPresets = {
