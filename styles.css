@@ -1,0 +1,19 @@
+/* styles.css */
+
+/* Add styles here to customize the appearance of your app */
+
+/* styles.css */
+#buildingType {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #777;
+    background: #444;
+    color: white;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+#buildingType option {
+    background: #333;
+    color: white;
+}

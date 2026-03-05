@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图片风格化转换</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #1E1E1E;
+            color: #FFFFFF;
+        }
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            background: #2D2D2D;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+        }
+        .image-box {
+            width: 300px;
+            height: 300px;
+            background: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+            overflow: hidden;
+            border: 1px solid #555;
+        }
+        .image-box img {
+            max-width: 100%;
+            max-height: 100%;
+        }
+        .controls {
+		    margin-top: 50px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+		.controls p {
+			display: inline;
+			margin-block-end: unset;
+			font-size: smaller;
+		}
+        button {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background: #444;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+            border: 1px solid #777;
+        }
+        button:hover {
+            background: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>
+            <p>转换前</p>
+            <div class="image-box" id="beforeImagePreview"></div>
+        </div>
+        <div>
+            <p>转换后</p>
+            <div class="image-box selected" id="afterImagePreview"></div>
+        </div>
+        <div class="controls">
+            <button id="importImage">导入图片</button>
+            <button id="saveImage">保存图片</button>
+            <p>风格化转换</p>
+            <button id="lineArt">线条</button>
+            <button id="anime">动漫</button>
+            <button id="sketch">素描</button>
+            <!-- 新增建筑类型选择 -->
+            <p>建筑类型适配</p>
+            <select id="buildingType">
+                <option value="">请选择建筑类型</option>
+                <option value="residence">民居</option>
+                <option value="government">官府</option>
+                <option value="palace">皇宫</option>
+                <option value="bridge">桥梁</option>
+            </select>
+        </div>
+    </div>
+    <script src="renderer.js"></script>
+    <script src="styles.css"></script>
+</body>
+</html>
